@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrapyard Orbit</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #04050c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: monospace, sans-serif; }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #05060f; cursor: crosshair; }
+  #hint { color: #5a6b8a; font-size: 12px; text-align: center; padding: 6px 0 0; margin: 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <p id="hint">Mouse / WASD gerak &middot; tahan SPASI / klik = MAGNET ON &middot; ENTER mulai &middot; R restart &middot; M mute</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
